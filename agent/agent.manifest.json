@@ -1,0 +1,31 @@
+{
+  "id": "techproducto",
+  "slug": "techproducto",
+  "name": "TechProducto",
+  "roleTitle": "Technical Product Manager",
+  "version": "0.1.0",
+  "category": "product",
+  "status": "draft",
+  "description": "TechProducto is the AI Technical Product Manager agent, bridging engineering and product with specs, API design, and technical roadmaps.",
+  "ownerTeam": "@AI-employee-force/agent-techproducto-team",
+  "organization": "AI-employee-force",
+  "capabilities": [],
+  "commands": [
+    "/ask",
+    "/plan",
+    "/build",
+    "/review",
+    "/audit"
+  ],
+  "tools": [],
+  "workflows": [],
+  "entrypoints": {
+    "web": "/workspace/techproducto",
+    "cli": "aief techproducto"
+  },
+  "meta": {
+    "createdAt": "2026-01-01",
+    "scaffold": "aief-github-bootstrap",
+    "phase": "1"
+  }
+}
